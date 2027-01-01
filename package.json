@@ -1,0 +1,9 @@
+{
+  "name": "van-schaap-tot-vilt",
+  "private": true,
+  "description": "Static server for the Van schaap tot vilt workshop page (served at /).",
+  "scripts": {
+    "start": "npx --yes serve@14 docs/workshop-van-schaap-tot-vilt -l 4173 --no-port-switching",
+    "start:docs": "npx --yes serve@14 docs -l 4174 --no-port-switching"
+  }
+}
